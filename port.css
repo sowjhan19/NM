@@ -1,0 +1,94 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Background */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  perspective: 1000px;
+  color: #fff;
+}
+
+/* Container */
+.portfolio-container {
+  width: 350px;
+  height: 500px;
+  perspective: 1500px;
+}
+
+/* Card */
+.card {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+  transform-style: preserve-3d;
+  transition: transform 0.6s ease;
+}
+
+/* Card content */
+.card-content {
+  padding: 30px;
+  transform: translateZ(70px);
+}
+
+.title {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.subtitle {
+  font-size: 1rem;
+  color: #cbd5e1;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.info {
+  margin-bottom: 25px;
+}
+
+.info p {
+  margin: 10px 0;
+  font-size: 1rem;
+}
+
+.info a {
+  color: #facc15;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.info a:hover {
+  color: #fff;
+}
+
+.btn {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background: #facc15;
+  color: #1e293b;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background: #fbbf24;
+  transform: scale(1.05);
+}
